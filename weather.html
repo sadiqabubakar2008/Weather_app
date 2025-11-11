@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="weather.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.9/css/weather-icons.min.css">
+</head>
+
+<body>
+    <header class="top-bar">
+        <div class="logo">
+            <i class="wi wi-day-sunny logo-icon"></i>
+            <span>Weather Now</span>
+        </div>
+
+        <div class="units-menu">
+            <button class="units-btn">Units ▾</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="title">How’s the sky looking today?</h1>
+
+        <div class="search-box">
+            <input type="text" class="search-input" placeholder="Search for a place...">
+            <button class="search-btn">Search</button>
+        </div>
+
+        <section class="main-weather">
+            <div class="weather-card">
+                <h2 class="location">Berlin, Germany</h2>
+                <p class="date">Tuesday, Aug 5, 2025</p>
+
+                <div class="temperature-box">
+                    <i class="wi wi-day-sunny big-icon"></i>
+                    <span class="temperature">20°</span>
+                </div>
+
+                <div class="metrics">
+                    <div class="metric-item">
+                        <p class="label">Feels Like</p>
+                        <p class="value">18°</p>
+                    </div>
+                    <div class="metric-item">
+                        <p class="label">Humidity</p>
+                        <p class="value">46%</p>
+                    </div>
+                    <div class="metric-item">
+                        <p class="label">Wind</p>
+                        <p class="value">14 km/h</p>
+                    </div>
+                    <div class="metric-item">
+                        <p class="label">Precipitation</p>
+                        <p class="value">0 mm</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hourly-card">
+                <div class="hour-header">
+                    <span>Hourly forecast</span>
+                    <button class="day-btn">Tuesday ▾</button>
+                </div>
+
+                <div class="hour-list">
+                    <div class="hour-item">
+                        <i class="wi wi-cloudy"></i>
+                        <span>3 PM</span>
+                        <span>20°</span>
+                    </div>
+                    <div class="hour-item">
+                        <i class="wi wi-day-sunny"></i>
+                        <span>4 PM</span>
+                        <span>20°</span>
+                    </div>
+                    <div class="hour-item">
+                        <i class="wi wi-day-cloudy"></i>
+                        <span>5 PM</span>
+                        <span>20°</span>
+                    </div>
+                    <div class="hour-item">
+                        <i class="wi wi-day-haze"></i>
+                        <span>6 PM</span>
+                        <span>19°</span>
+                    </div>
+                    <div class="hour-item">
+                        <i class="wi wi-cloud"></i>
+                        <span>7 PM</span>
+                        <span>18°</span>
+                    </div>
+                    <div class="hour-item">
+                        <i class="wi wi-night-clear"></i>
+                        <span>8 PM</span>
+                        <span>18°</span>
+                    </div>
+                    <div class="hour-item">
+                        <i class="wi wi-night-alt-cloudy"></i>
+                        <span>9 PM</span>
+                        <span>17°</span>
+                    </div>
+                    <div class="hour-item">
+                        <i class="wi wi-night-alt-hail"></i>
+                        <span>10 PM</span>
+                        <span>17°</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="daily-section">
+            <h3 class="daily-title">Daily forecast</h3>
+
+            <div class="daily-row">
+                <div class="day-box">
+                    <p>Tue</p>
+                    <i class="wi wi-day-cloudy daily-icon"></i>
+                    <p>20° | 14°</p>
+                </div>
+
+                <div class="day-box">
+                    <p>Wed</p>
+                    <i class="wi wi-day-sunny daily-icon"></i>
+                    <p>21° | 15°</p>
+                </div>
+
+                <div class="day-box">
+                    <p>Thu</p>
+                    <i class="wi wi-day-cloudy-high daily-icon"></i>
+                    <p>24° | 14°</p>
+                </div>
+
+                <div class="day-box">
+                    <p>Fri</p>
+                    <i class="wi wi-day-haze daily-icon"></i>
+                    <p>25° | 13°</p>
+                </div>
+
+                <div class="day-box">
+                    <p>Sat</p>
+                    <i class="wi wi-day-cloudy daily-icon"></i>
+                    <p>21° | 15°</p>
+                </div>
+
+                <div class="day-box">
+                    <p>Sun</p>
+                    <i class="wi wi-day-sunny-overcast daily-icon"></i>
+                    <p>25° | 15°</p>
+                </div>
+
+                <div class="day-box">
+                    <p>Mon</p>
+                    <i class="wi wi-day-cloudy-windy daily-icon"></i>
+                    <p>24° | 16°</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
